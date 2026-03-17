@@ -1,0 +1,7 @@
+streamlit
+requests
+python-dotenv
+PyPDF2
+gtts
+tornado==6.3.3
+
